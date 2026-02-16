@@ -1,0 +1,74 @@
+{
+  "users": [
+    {
+      "id": "valid",
+      "tc": "12345678901",
+      "password": "111111",
+      "expected": "Success",
+      "description": "Geçerli kullanıcı"
+    },
+    {
+      "id": "invalid_tc_short",
+      "tc": "123",
+      "password": "111111",
+      "expected": "Fail",
+      "description": "TC çok kısa"
+    },
+    {
+      "id": "invalid_tc_long",
+      "tc": "123456789012345",
+      "password": "111111",
+      "expected": "Fail",
+      "description": "TC çok uzun"
+    },
+    {
+      "id": "invalid_password",
+      "tc": "12345678901",
+      "password": "wrongpassword",
+      "expected": "Fail",
+      "description": "Yanlış şifre"
+    },
+    {
+      "id": "empty_fields",
+      "tc": "",
+      "password": "",
+      "expected": "Fail",
+      "description": "Boş alanlar"
+    },
+    {
+      "id": "empty_tc",
+      "tc": "",
+      "password": "111111",
+      "expected": "Fail",
+      "description": "Boş TC"
+    },
+    {
+      "id": "empty_password",
+      "tc": "12345678901",
+      "password": "",
+      "expected": "Fail",
+      "description": "Boş şifre"
+    },
+    {
+      "id": "user1",
+      "tc": "11111111111",
+      "password": "111111",
+      "expected": "Success",
+      "description": "Test kullanıcı 1"
+    },
+    {
+      "id": "user2",
+      "tc": "22222222222",
+      "password": "222222",
+      "expected": "Success",
+      "description": "Test kullanıcı 2"
+    },
+    {
+      "id": "user3",
+      "tc": "33333333333",
+      "password": "333333",
+      "expected": "Success",
+      "description": "Test kullanıcı 3"
+    }
+  ]
+}
